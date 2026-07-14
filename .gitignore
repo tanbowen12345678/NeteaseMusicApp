@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+bin/
+build/
+.deps/
+.pkg/
+*.spec.bk
+.DS_Store
+*.log
